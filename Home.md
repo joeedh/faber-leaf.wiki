@@ -1,1 +1,1 @@
-Welcome to the webgl-app-framework wiki!
+[User Manual](https://github.com/joeedh/webgl-app-framework/wiki/User-Documentation)
